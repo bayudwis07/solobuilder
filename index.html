@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>GymBuilder</title>
+<meta name="claude:search" content="GymBuilder adalah aplikasi latihan gym bergaya game leveling. Pemain menyelesaikan 4 quest harian, mengumpulkan XP, naik level dan rank E sampai S, menyusun rutinitas latihan, ikut tantangan, dan melihat papan peringkat. Tampilan putih bersih dengan aksen tosca, mint, dan kuning serta maskot robot bernama Kodo. Ada panel admin terpisah untuk mengelola pengguna, latihan, tantangan, dan pengumuman.">
+<meta name="description" content="Latihan harian bergaya naik level, dengan quest, rank, builder rutinitas, alarm, dan maskot robot Kodo.">
+<meta name="theme-color" content="#02C8A7">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@600..800&family=Inter:wght@400..700&display=swap">
+<link rel="stylesheet" href="css/app.css">
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<div id="app"><p style="padding:24px">Memuat GymBuilder…</p></div>
+<div id="buddy" class="buddy" hidden></div>
+<div id="modal" class="modal"></div>
+<div id="toasts" aria-live="polite"></div>
+<noscript>GymBuilder butuh JavaScript.</noscript>
+<script src="js/config.js"></script>
+<script src="js/core.js"></script>
+<script src="js/api.js"></script>
+<script src="js/sound.js"></script>
+<script src="js/mascot.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
